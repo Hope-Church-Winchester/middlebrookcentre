@@ -33,19 +33,21 @@ Old Webflow addresses send visitors to the new pages: `/pricing/` goes to Rooms 
 
 Edit the HTML file on GitHub (the pencil icon) and commit. GitHub Pages republishes within a minute or two. Each page has its own header and footer, so a change to either needs making in all three pages.
 
-## Before switching the domain
+## Hosting and domain
 
-- [ ] Turn on GitHub Pages: Settings → Pages → Deploy from a branch → `main`, folder `/ (root)`.
-- [ ] Check every page at the github.io address, on a phone too.
+The site is live at middlebrookcentre.org, served by GitHub Pages from the `main` branch (folder `/ (root)`). The custom domain is set in Settings → Pages, and the `CNAME` file holds it, so don't delete that file.
+
+- The domain's DNS must point at GitHub Pages. For reference, GitHub's records are A records to `185.199.108.153`, `185.199.109.153`, `185.199.110.153` and `185.199.111.153`, and a `www` CNAME to `hope-church-winchester.github.io`.
+- HTTPS is enforced, and `www.middlebrookcentre.org` redirects to `middlebrookcentre.org`.
+- The old Webflow plan ends on 29 March 2027.
+
+## Launch checklist (done)
+
+- [x] GitHub Pages turned on.
+- [x] Every page checked at the github.io address, on a phone too.
 - [x] Spaces reel added.
-- [ ] Permissions cleared: hirer logos, testimonials, Matt's photo and wording, people shown in photos and the reel.
-- [ ] Facts on the About page checked (dates, names, "more than 80 years").
-- [ ] Privacy and cookies page checked by whoever looks after data protection.
-- [ ] Sign-off from leaders as needed.
-
-## Switching the domain (last step)
-
-1. In Settings → Pages, enter `middlebrookcentre.org` as the custom domain. GitHub adds a `CNAME` file.
-2. With whoever manages the domain, point its DNS at GitHub Pages: A records to `185.199.108.153`, `185.199.109.153`, `185.199.110.153` and `185.199.111.153`, and a `www` CNAME to `hope-church-winchester.github.io`.
-3. Once GitHub shows the domain as verified, tick Enforce HTTPS.
-4. Keep the Webflow site until the new one is live and working. The Webflow plan ends on 29 March 2027.
+- [x] Permissions cleared: hirer logos, testimonials, Matt's photo and wording, people shown in photos and the reel.
+- [x] Facts on the About page checked (dates, names, "more than 80 years").
+- [x] Privacy and cookies page checked by whoever looks after data protection.
+- [x] Sign-off from leaders as needed.
+- [x] Domain switched to GitHub Pages.

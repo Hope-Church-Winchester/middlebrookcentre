@@ -1,1 +1,46 @@
-# middlebrookcentre
+# Middle Brook Centre website
+
+The venue-hire website for the Middle Brook Centre, Middle Brook Street, Winchester, run by Hope Church Winchester. It replaces the old Webflow site at middlebrookcentre.org.
+
+It's a plain static site: HTML, one stylesheet and one small script. There's no build step and nothing to install. It's hosted on GitHub Pages.
+
+## Pages
+
+| Address | File |
+|---|---|
+| `/` Home | `index.html` |
+| `/rooms/` Rooms and prices | `rooms/index.html` |
+| `/about/` About | `about/index.html` |
+| Page not found | `404.html` |
+
+Old Webflow addresses send visitors to the new pages: `/pricing/` goes to Rooms and prices, `/contact-us/` to the contact section on Home and `/about-us/` to About.
+
+## Where things live
+
+- `assets/css/site.css`: fonts, shared styles, the logo strip and the video. Most layout is written inline in each page.
+- `assets/js/site.js`: the copyright year and the video's play and pause. The site works without it.
+- `assets/img/`: photos, illustrations, logos and the share image (`share.jpg`, shown when a link is shared).
+- `assets/fonts/`: Archivo and Plus Jakarta Sans, hosted here so no visitor data goes to Google. Both use the SIL Open Font Licence (the `-OFL.txt` files).
+- `assets/video/`: put the exported spaces reel here as `spaces-reel.mp4`. Until it's added, the Home page shows a still image.
+- `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`: the MB icon.
+- `robots.txt`, `sitemap.xml`: for search engines.
+
+## Making a change
+
+Edit the HTML file on GitHub (the pencil icon) and commit. GitHub Pages republishes within a minute or two. Each page has its own header and footer, so a change to either needs making in all three pages.
+
+## Before switching the domain
+
+- [ ] Turn on GitHub Pages: Settings → Pages → Deploy from a branch → `main`, folder `/ (root)`.
+- [ ] Check every page at the github.io address, on a phone too.
+- [ ] Add the reel as `assets/video/spaces-reel.mp4`.
+- [ ] Permissions cleared: hirer logos, testimonials, Matt's photo and wording, Jason Healy's quote (with the Safeguarding Lead), people shown in photos and the reel.
+- [ ] Facts on the About page checked (dates, names, "more than 70 years").
+- [ ] Sign-off from leaders as needed.
+
+## Switching the domain (last step)
+
+1. In Settings → Pages, enter `middlebrookcentre.org` as the custom domain. GitHub adds a `CNAME` file.
+2. With whoever manages the domain, point its DNS at GitHub Pages: A records to `185.199.108.153`, `185.199.109.153`, `185.199.110.153` and `185.199.111.153`, and a `www` CNAME to `hope-church-winchester.github.io`.
+3. Once GitHub shows the domain as verified, tick Enforce HTTPS.
+4. Keep the Webflow site until the new one is live and working. The Webflow plan ends on 29 March 2027.

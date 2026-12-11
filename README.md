@@ -34,7 +34,7 @@ Edit the HTML file on GitHub (the pencil icon) and commit. GitHub Pages republis
 - [ ] Turn on GitHub Pages: Settings → Pages → Deploy from a branch → `main`, folder `/ (root)`.
 - [ ] Check every page at the github.io address, on a phone too.
 - [x] Spaces reel added.
-- [ ] Permissions cleared: hirer logos, testimonials, Matt's photo and wording, Jason Healy's quote (with the Safeguarding Lead), people shown in photos and the reel.
+- [ ] Permissions cleared: hirer logos, testimonials, Matt's photo and wording, people shown in photos and the reel.
 - [ ] Facts on the About page checked (dates, names, "more than 70 years").
 - [ ] Sign-off from leaders as needed.
 

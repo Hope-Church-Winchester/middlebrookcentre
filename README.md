@@ -39,7 +39,7 @@ Edit the HTML file on GitHub (the pencil icon) and commit. GitHub Pages republis
 - [ ] Check every page at the github.io address, on a phone too.
 - [x] Spaces reel added.
 - [ ] Permissions cleared: hirer logos, testimonials, Matt's photo and wording, people shown in photos and the reel.
-- [ ] Facts on the About page checked (dates, names, "more than 70 years").
+- [ ] Facts on the About page checked (dates, names, "more than 80 years").
 - [ ] Privacy and cookies page checked by whoever looks after data protection.
 - [ ] Sign-off from leaders as needed.
 

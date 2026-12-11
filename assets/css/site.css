@@ -30,3 +30,20 @@ table{max-width:100%}
 .mbc-reel-toggle[hidden]{display:none}
 .mbc-reel-icon{display:block;width:16px;height:18px;border-left:5px solid #2A2540;border-right:5px solid #2A2540}
 .mbc-reel-toggle[data-state="paused"] .mbc-reel-icon{width:0;height:0;border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent #2A2540;margin-left:4px}
+
+/* Cookie choice */
+.mbc-cookies{position:fixed;left:16px;right:16px;bottom:16px;z-index:20;max-width:760px;margin:0 auto;background:#2A2540;color:#FFFFFF;border-radius:16px;padding:20px 24px;box-shadow:0 12px 40px rgba(0,0,0,.3);display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;line-height:1.5}
+.mbc-cookies[hidden]{display:none}
+.mbc-cookies-text{margin:0;flex:1 1 320px}
+.mbc-cookies-text a{color:#FFFFFF}
+.mbc-cookies-actions{display:flex;flex-wrap:wrap;gap:10px}
+.mbc-cookies button{font:inherit;font-weight:600;border-radius:999px;padding:12px 22px;cursor:pointer}
+.mbc-cookies-yes{background:#A4BE4C;color:#2A2540;border:2px solid #A4BE4C}
+.mbc-cookies-no{background:transparent;color:#FFFFFF;border:2px solid #FFFFFF}
+.mbc-cookie-link{background:none;border:0;padding:0;font:inherit;color:#D9D4E4;text-decoration:underline;cursor:pointer;text-align:left}
+.mbc-prose h2{font-size:26px;line-height:1.2;margin:48px 0 12px}
+.mbc-prose p,.mbc-prose li{max-width:42em}
+.mbc-prose ul{padding-left:22px}
+.mbc-prose table{border-collapse:collapse;width:100%;max-width:42em;font-size:16px}
+.mbc-prose th,.mbc-prose td{text-align:left;padding:10px 12px;border-top:1px solid #D9D4E4;vertical-align:top;overflow-wrap:anywhere}
+@media (max-width:560px){.mbc-prose th,.mbc-prose td{padding:8px 6px;font-size:14px}}

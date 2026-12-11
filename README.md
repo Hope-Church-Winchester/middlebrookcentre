@@ -24,6 +24,8 @@ Old Webflow addresses send visitors to the new pages: `/pricing/` goes to Rooms 
 - `assets/video/spaces-reel.mp4`: the 20-second spaces reel on the Home page (no sound; best exported at 1920×1080). Its still is `assets/img/spaces-reel-poster.webp`. To replace it, export a new MP4 and keep the same file name.
 - `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`: the MB icon.
 - `robots.txt`, `sitemap.xml`: for search engines.
+- `llms.txt`: a plain-text summary of the venue, rooms, prices and booking for AI search tools. Update it when prices or facts change.
+- Each page has a description, share image (`assets/img/share*.jpg`, 1200 × 630) and structured data for Google in its `<head>`. Update those too if a page changes a lot.
 
 ## Making a change
 

@@ -21,7 +21,7 @@ Old Webflow addresses send visitors to the new pages: `/pricing/` goes to Rooms 
 - `assets/js/site.js`: the copyright year and the video's play and pause. The site works without it.
 - `assets/img/`: photos, illustrations, logos and the share image (`share.jpg`, shown when a link is shared).
 - `assets/fonts/`: Archivo and Plus Jakarta Sans, hosted here so no visitor data goes to Google. Both use the SIL Open Font Licence (the `-OFL.txt` files).
-- `assets/video/`: put the exported spaces reel here as `spaces-reel.mp4`. Until it's added, the Home page shows a still image.
+- `assets/video/spaces-reel.mp4`: the 20-second spaces reel on the Home page (1280×720, no sound). Its still is `assets/img/spaces-reel-poster.webp`. To replace it, export a new MP4 and keep the same file name.
 - `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`: the MB icon.
 - `robots.txt`, `sitemap.xml`: for search engines.
 
@@ -33,7 +33,7 @@ Edit the HTML file on GitHub (the pencil icon) and commit. GitHub Pages republis
 
 - [ ] Turn on GitHub Pages: Settings → Pages → Deploy from a branch → `main`, folder `/ (root)`.
 - [ ] Check every page at the github.io address, on a phone too.
-- [ ] Add the reel as `assets/video/spaces-reel.mp4`.
+- [x] Spaces reel added.
 - [ ] Permissions cleared: hirer logos, testimonials, Matt's photo and wording, Jason Healy's quote (with the Safeguarding Lead), people shown in photos and the reel.
 - [ ] Facts on the About page checked (dates, names, "more than 70 years").
 - [ ] Sign-off from leaders as needed.

@@ -21,7 +21,7 @@ Old Webflow addresses send visitors to the new pages: `/pricing/` goes to Rooms 
 - `assets/js/site.js`: the copyright year and the video's play and pause. The site works without it.
 - `assets/img/`: photos, illustrations, logos and the share image (`share.jpg`, shown when a link is shared).
 - `assets/fonts/`: Archivo and Plus Jakarta Sans, hosted here so no visitor data goes to Google. Both use the SIL Open Font Licence (the `-OFL.txt` files).
-- `assets/video/spaces-reel.mp4`: the 20-second spaces reel on the Home page (1280×720, no sound). Its still is `assets/img/spaces-reel-poster.webp`. To replace it, export a new MP4 and keep the same file name.
+- `assets/video/spaces-reel.mp4`: the 20-second spaces reel on the Home page (no sound; best exported at 1920×1080). Its still is `assets/img/spaces-reel-poster.webp`. To replace it, export a new MP4 and keep the same file name.
 - `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`: the MB icon.
 - `robots.txt`, `sitemap.xml`: for search engines.
 
